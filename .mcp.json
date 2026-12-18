@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai-scaling-os": {
+      "type": "http",
+      "url": "https://pms.aiscaling.ai/mcp"
+    }
+  }
+}

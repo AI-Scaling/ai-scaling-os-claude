@@ -1,0 +1,12 @@
+{
+  "name": "ai-scaling-os",
+  "version": "1.0.3",
+  "description": "Review leads, deals and team tasks in your AI Scaling OS workspace with read-only access.",
+  "author": {
+    "name": "AI Scaling",
+    "url": "https://aiscaling.ai"
+  },
+  "homepage": "https://aiscaling.ai",
+  "displayName": "AI Scaling OS",
+  "privacyPolicyUrl": "https://aiscaling.ai/privacy"
+}
